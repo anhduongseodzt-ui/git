@@ -1,0 +1,41 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\folderC#\\git\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{9A9AD6E8-154F-4DF1-BD62-402FA3595CC0}|git\\git.csproj|d:\\folderc#\\git\\git\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9A9AD6E8-154F-4DF1-BD62-402FA3595CC0}|git\\git.csproj|solutionrelative:git\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{e8b06f52-6d01-11d2-aa7d-00c04f990343}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\folderC#\\git\\git\\Program.cs",
+              "RelativeDocumentMoniker": "git\\Program.cs",
+              "ToolTip": "D:\\folderC#\\git\\git\\Program.cs",
+              "RelativeToolTip": "git\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-11T15:22:31.777Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
